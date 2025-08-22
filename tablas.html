@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tablas</title>
+</head>
+<body>
+    <h1>ejemplos de tablas</h1>
+    <!--
+    proposito para utilizar tablas:
+    -organizar un sistema de numeracion
+    -organizacion de posiciones
+    -horarios de materias
+    -playlist
+    -clasificacion general de elementos: colores
+    -estudios medicos (analisis)
+    -->
+
+    <table>
+        <tr> <!--es una fila. table row-->
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Edad</th>
+        </tr>
+        <tr>
+            <td>Joaquin</td>
+            <td>Peneipil</td>
+            <td>16</td>
+        </tr>
+    </table>
+
+    <!--armar una tabla de productos y precios. total 2 productos-->
+
+    <table>
+        <tr>
+            <th>productos</th>
+        </tr>
+        <tr>
+            <td>yerba</th>
+            <td>galletitas</th>
+        </tr>
+        <tr>
+            <td>5.000$</td>
+            <td>2.000$</td>
+        </tr>
+    </table>
+
+    <h2>expandir celdas</h2>
+    <h3>atributo colspan</h3>
+    <table>
+        <tr>
+            <th colspan="3"> tipos de computadoras</th>
+        </tr>
+        <tr>
+            <td>laptops</td>
+            <td>desktop</td>
+            <td>supercomputadoras</td>
+        </tr>
+    </table>
+
+    <h3>atributo rowspan</h3>
+     <table>
+        <tr>
+            <th rowspan="3">tipos de computadoras</th>
+            <td>laptops</td>
+        </tr>
+        <tr>
+            <td>desktops</td>
+        </tr>
+        <tr>
+            <td>supercomputadoras</td>
+        </tr>
+     </table>
+
+<!-- - ¿Cual es la etiqueta principal utilizada para crear una tabla en HTML?
+- ¿Qué etiqueta se utiliza para definir una fila en una tabla?
+- ¿Cuál es la etiqueta utilizada para crear una celda de encabezado en una tabla?
+- ¿Cuál es la etiqueta utilizada para crear una celda de datos en una tabla?
+- ¿Qué atributo se utiliza para especificar cuántas columnas debe abarcar una celda?
+- ¿Qué atributo se utiliza para especificar cuántas filas debe abarcar una celda?
+- Si necesitamos crear una tabla con 10 filas ¿qué etiqueta y cuántas veces se debe utilizar para definir las filas?-->
+
+<!-- 1- La etiqueta principal es <table>, sirve para definir el inicio y el fin de una tabla.
+     2- La etiqueta utilizada es <tr> (table row), se usa para agrupar celdas en una misma fila.
+     3- Para crear una celda de encabezado se utiliza la etiqueta <th> (table header).
+     4- La etiqueta utilizada es <td> (table data), que se usa para ingresar datos en las celdas de una tabla.
+     5- El atributo que permite abarcar varias columnas es colspan.
+     6- El atributo es rowspan, que permite que una celda se extienda verticalmente sobre varias filas.
+     7- Se debe utilizar la etiqueta <tr> 10 veces, ya que cada <tr> representa una fila de la tabla.
+        
+        -->
+
+        
+</body>
+</html>
